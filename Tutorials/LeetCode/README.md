@@ -38,13 +38,13 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [Go](Solutions/7-Reverse_Integer.go)
 
-### 8. String to Integer (atoi)
-- 📄 [Question](Questions/8-String_to_Integer_(atoi).md)
+### 8. String to Integer atoi
+- 📄 [Question](Questions/8-String_to_Integer_atoi.md)
 - 💻 Solutions:
   - [Python](Solutions/8-String_to_Integer_atoi.py)
 
-### 9. Palandrome Number
-- 📄 [Question](Questions/9-Palandrome_Number.md)
+### 9. Palindrome Number
+- 📄 [Question](Questions/9-Palindrome_Number.md)
 - 💻 Solutions:
   - [Go](Solutions/9-Palandrome_Number.go)
   - [Go](Solutions/9-Palindrome_Number.go)
@@ -130,8 +130,8 @@ There are multiple solutions for each question, these are my own solutions for t
   - [Python](Solutions/24-Swap_Nodes_in_Pairs.py)
   - [Rust](Solutions/24-Swap_Nodes_in_Pairs.rs)
 
-### 25. Reverse Nodes in k-Group
-- 📄 [Question](Questions/25-Reverse_Nodes_in_k-Group.md)
+### 25. Reverse Nodes in k Group
+- 📄 [Question](Questions/25-Reverse_Nodes_in_k_Group.md)
 - 💻 Solutions:
   - [Python](Solutions/25-Reverse_Nodes_in_k-Group.py)
   - [Python](Solutions/25-Reverse_Nodes_in_k_Group.py)
@@ -258,14 +258,14 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [Go](Solutions/49-Group_Anagrams.go)
 
-### 50. Pow(x, n)
-- 📄 [Question](Questions/50-Pow(x, n).md)
+### 50. Pow x n
+- 📄 [Question](Questions/50-Pow_x_n.md)
 - 💻 Solutions:
   - [Rust](Solutions/50-Pow(x, n).rs)
   - [Rust](Solutions/50-Pow_x_n.rs)
 
-### 51. NQueens
-- 📄 [Question](Questions/51-NQueens.md)
+### 51. N Queens
+- 📄 [Question](Questions/51-N_Queens.md)
 - 💻 Solutions:
   - [Rust](Solutions/51-NQueens.rs)
   - [Rust](Solutions/51-N_Queens.rs)
@@ -361,8 +361,8 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [Go](Solutions/391-Perfect_Rectangle.go)
 
-### 559. Maximum Depth of N ary Tree
-- 📄 [Question](Questions/559-Maximum_Depth_of_N_ary_Tree.md)
+### 559. Maximum Depth of N-ary Tree
+- 📄 [Question](Questions/559-Maximum_Depth_of_N-ary_Tree.md)
 - 💻 Solutions:
   - [Go](Solutions/559-Maximum_Depth_of_N-ary_Tree.go)
   - [Go](Solutions/559-Maximum_Depth_of_N_ary_Tree.go)
@@ -514,8 +514,8 @@ There are multiple solutions for each question, these are my own solutions for t
   - [Python](Solutions/3543-Maximum_Weighted_K-Edge_Path.py)
   - [Python](Solutions/3543-Maximum_Weighted_K_Edge_Path.py)
 
-### 3754. Concatenate Non Zero Digits and Multiply by Sum I
-- 📄 [Question](Questions/3754-Concatenate_Non_Zero_Digits_and_Multiply_by_Sum_I.md)
+### 3754. Concatenate Non-Zero Digits and Multiply by Sum I
+- 📄 [Question](Questions/3754-Concatenate_Non-Zero_Digits_and_Multiply_by_Sum_I.md)
 - 💻 Solutions:
   - [Go](Solutions/3754-Concatenate_Non-Zero_Digits_and_Multiply_by_Sum_I.go)
   - [Go](Solutions/3754-Concatenate_Non_Zero_Digits_and_Multiply_by_Sum_I.go)
