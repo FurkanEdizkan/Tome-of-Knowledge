@@ -55,8 +55,8 @@ There are multiple solutions for each question, these are my own solutions for t
   - [Java](Solutions/10-Regular_Expression_Matching.java)
   - [Python](Solutions/10-Regular_Expression_Matching.py)
 
-### 11. Container with Most Water
-- 📄 [Question](Questions/11-Container_with_Most_Water.md)
+### 11. Container With Most Water
+- 📄 [Question](Questions/11-Container_With_Most_Water.md)
 - 💻 Solutions:
   - [Python](Solutions/11-Container_With_Most_Water.py)
   - [Python](Solutions/11-Container_with_Most_Water.py)
@@ -130,8 +130,8 @@ There are multiple solutions for each question, these are my own solutions for t
   - [Python](Solutions/24-Swap_Nodes_in_Pairs.py)
   - [Rust](Solutions/24-Swap_Nodes_in_Pairs.rs)
 
-### 25. Reverse Nodes in k-Group
-- 📄 [Question](Questions/25-Reverse_Nodes_in_k-Group.md)
+### 25. Reverse Nodes in k Group
+- 📄 [Question](Questions/25-Reverse_Nodes_in_k_Group.md)
 - 💻 Solutions:
   - [Python](Solutions/25-Reverse_Nodes_in_k-Group.py)
   - [Python](Solutions/25-Reverse_Nodes_in_k_Group.py)
@@ -270,8 +270,8 @@ There are multiple solutions for each question, these are my own solutions for t
   - [Rust](Solutions/51-NQueens.rs)
   - [Rust](Solutions/51-N_Queens.rs)
 
-### 52. N Queens II
-- 📄 [Question](Questions/52-N_Queens_II.md)
+### 52. NQueens II
+- 📄 [Question](Questions/52-NQueens_II.md)
 - 💻 Solutions:
   - [Rust](Solutions/52-NQueens_II.rs)
   - [Rust](Solutions/52-N_Queens_II.rs)
@@ -361,8 +361,8 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [Go](Solutions/391-Perfect_Rectangle.go)
 
-### 559. Maximum Depth of N ary Tree
-- 📄 [Question](Questions/559-Maximum_Depth_of_N_ary_Tree.md)
+### 559. Maximum Depth of N-ary Tree
+- 📄 [Question](Questions/559-Maximum_Depth_of_N-ary_Tree.md)
 - 💻 Solutions:
   - [Go](Solutions/559-Maximum_Depth_of_N-ary_Tree.go)
   - [Go](Solutions/559-Maximum_Depth_of_N_ary_Tree.go)
@@ -397,8 +397,8 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [Rust](Solutions/1422-Maximum_Score_After_Splitting_a_String.rs)
 
-### 1457. PseudoPalindromic Paths in a Binary Tree
-- 📄 [Question](Questions/1457-PseudoPalindromic_Paths_in_a_Binary_Tree.md)
+### 1457. Pseudo Palindromic Paths in a Binary Tree
+- 📄 [Question](Questions/1457-Pseudo_Palindromic_Paths_in_a_Binary_Tree.md)
 - 💻 Solutions:
   - [Rust](Solutions/1457-PseudoPalindromic_Paths_in_a_Binary_Tree.rs)
   - [Rust](Solutions/1457-Pseudo_Palindromic_Paths_in_a_Binary_Tree.rs)
@@ -514,8 +514,8 @@ There are multiple solutions for each question, these are my own solutions for t
   - [Python](Solutions/3543-Maximum_Weighted_K-Edge_Path.py)
   - [Python](Solutions/3543-Maximum_Weighted_K_Edge_Path.py)
 
-### 3754. Concatenate Non Zero Digits and Multiply by Sum I
-- 📄 [Question](Questions/3754-Concatenate_Non_Zero_Digits_and_Multiply_by_Sum_I.md)
+### 3754. Concatenate Non-Zero Digits and Multiply by Sum I
+- 📄 [Question](Questions/3754-Concatenate_Non-Zero_Digits_and_Multiply_by_Sum_I.md)
 - 💻 Solutions:
   - [Go](Solutions/3754-Concatenate_Non-Zero_Digits_and_Multiply_by_Sum_I.go)
   - [Go](Solutions/3754-Concatenate_Non_Zero_Digits_and_Multiply_by_Sum_I.go)
