@@ -66,8 +66,8 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [TypeScript](Solutions/12-Integer_to_Roman.ts)
 
-### 13. Roman To Integer
-- 📄 [Question](Questions/13-Roman_To_Integer.md)
+### 13. Roman to Integer
+- 📄 [Question](Questions/13-Roman_to_Integer.md)
 - 💻 Solutions:
   - [Rust](Solutions/13-Roman_To_Integer.rs)
   - [Rust](Solutions/13-Roman_to_Integer.rs)
@@ -258,20 +258,20 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [Go](Solutions/49-Group_Anagrams.go)
 
-### 50. Pow(x, n)
-- 📄 [Question](Questions/50-Pow(x, n).md)
+### 50. Pow x n
+- 📄 [Question](Questions/50-Pow_x_n.md)
 - 💻 Solutions:
   - [Rust](Solutions/50-Pow(x, n).rs)
   - [Rust](Solutions/50-Pow_x_n.rs)
 
-### 51. NQueens
-- 📄 [Question](Questions/51-NQueens.md)
+### 51. N Queens
+- 📄 [Question](Questions/51-N_Queens.md)
 - 💻 Solutions:
   - [Rust](Solutions/51-NQueens.rs)
   - [Rust](Solutions/51-N_Queens.rs)
 
-### 52. NQueens II
-- 📄 [Question](Questions/52-NQueens_II.md)
+### 52. N Queens II
+- 📄 [Question](Questions/52-N_Queens_II.md)
 - 💻 Solutions:
   - [Rust](Solutions/52-NQueens_II.rs)
   - [Rust](Solutions/52-N_Queens_II.rs)
@@ -361,8 +361,8 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [Go](Solutions/391-Perfect_Rectangle.go)
 
-### 559. Maximum Depth of N-ary Tree
-- 📄 [Question](Questions/559-Maximum_Depth_of_N-ary_Tree.md)
+### 559. Maximum Depth of N ary Tree
+- 📄 [Question](Questions/559-Maximum_Depth_of_N_ary_Tree.md)
 - 💻 Solutions:
   - [Go](Solutions/559-Maximum_Depth_of_N-ary_Tree.go)
   - [Go](Solutions/559-Maximum_Depth_of_N_ary_Tree.go)
@@ -508,8 +508,8 @@ There are multiple solutions for each question, these are my own solutions for t
 - 💻 Solutions:
   - [C++](Solutions/3455-Shortest_Matching_Substring.cpp)
 
-### 3543. Maximum Weighted K Edge Path
-- 📄 [Question](Questions/3543-Maximum_Weighted_K_Edge_Path.md)
+### 3543. Maximum Weighted K-Edge Path
+- 📄 [Question](Questions/3543-Maximum_Weighted_K-Edge_Path.md)
 - 💻 Solutions:
   - [Python](Solutions/3543-Maximum_Weighted_K-Edge_Path.py)
   - [Python](Solutions/3543-Maximum_Weighted_K_Edge_Path.py)
